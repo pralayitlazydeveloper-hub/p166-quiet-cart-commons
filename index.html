@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiet Cart Commons — Clinic Document Shred Bin Status</title>
+<meta name="description" content="Lockable bins with blue status flags. Try bin states, route standing points, folder capacity and the closing check.">
+<meta name="theme-color" content="#F6EFEF">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Quiet Cart Commons — Shred Bin Status Illustrations">
+<meta property="og:description" content="Interactive nonclinical bin-state fixtures for clinic office housekeeping leads: secure and ready states, routes, capacity and closing checks.">
+<meta property="og:site_name" content="Quiet Cart Commons">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%233F2E1D'/%3E%3Crect x='14' y='22' width='30' height='30' rx='4' fill='%23E8EEF4'/%3E%3Cpath d='M44 22v18l11-6z' fill='%232F6FB4'/%3E%3Cpath d='M44 22v30' stroke='%23C12F94' stroke-width='4'/%3E%3Cpath d='M22 30h14M22 38h14' stroke='%233F2E1D' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<script>document.documentElement.className='js';</script>
+<style>
+:root{--bg:#F6EFEF;--ink:#3F2E1D;--accent:#C12F94;--paper:#FFFaf8;--flag:#2F6FB4;--line:rgba(63,46,29,.17);--soft:rgba(193,47,148,.12);--muted:#6B5540;--accent-ink:#8E1B6B;--radius:14px;--shadow:0 18px 44px rgba(63,46,29,.13);--font:"Segoe UI",Inter,ui-sans-serif,system-ui,-apple-system,Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.55;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(63,46,29,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(63,46,29,.05) 1px,transparent 1px);background-size:34px 34px}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--accent-ink);outline-offset:3px}
+.wrap{width:min(1160px,calc(100% - 40px));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:99}.skip:focus{left:12px;top:12px}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(246,239,239,.93);backdrop-filter:blur(12px);border-bottom:3px solid var(--flag)}
+.header-inner{display:flex;align-items:center;gap:16px;min-height:70px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em}.brand svg{width:38px;height:38px;flex:none}.brand small{display:block;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+.nav{margin-left:auto;display:flex;align-items:center;gap:2px}.nav a{padding:9px 10px;border-radius:9px;font-size:.83rem;font-weight:600;color:var(--muted)}.nav a:hover{background:var(--soft);color:var(--ink)}.nav .nav-cta{background:var(--ink);color:#fff;padding:10px 14px}.nav .nav-cta:hover{background:var(--accent-ink)}
+.menu-btn{display:none;margin-left:auto;border:1px solid var(--line);background:var(--paper);padding:9px 12px;border-radius:9px;font-weight:700;cursor:pointer}
+.hero{padding:58px 0 46px}.hero-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:44px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.72rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--accent-ink)}.eyebrow::before{content:"";width:24px;height:2px;background:var(--accent)}
+h1{font-size:clamp(2.35rem,5vw,4.05rem);line-height:1.04;letter-spacing:-.05em;margin:18px 0 16px;font-weight:800}
+h1 em{font-style:normal;color:var(--accent-ink)}
+.lede{font-size:1.05rem;max-width:38ch;color:var(--muted);margin:0 0 14px}
+.benefit{display:inline-flex;align-items:center;gap:8px;background:var(--flag);color:#fff;border-radius:999px;padding:8px 14px;font-size:.8rem;font-weight:700;margin-bottom:24px}
+.actions{display:flex;gap:11px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:999px;font-weight:700;font-size:.92rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent-ink);color:#fff;box-shadow:0 10px 24px rgba(193,47,148,.28)}.btn-secondary{background:transparent;border-color:var(--line)}.btn-secondary:hover{background:var(--paper)}
+.meta-strip{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;padding-top:16px;border-top:1px solid var(--line);font-size:.8rem;color:var(--muted)}.meta-strip strong{display:block;font-size:1.2rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.plan-card{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:16px;transform:perspective(1100px) rotateX(4deg);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.plan-card:hover{transform:perspective(1100px) rotateX(1deg) translateY(-3px)}
+.plan-card svg{width:100%;height:auto;display:block;border-radius:10px}
+.plan-top{display:flex;justify-content:space-between;gap:12px;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:var(--muted);padding:0 4px 10px}
+.flagwave{transform-origin:0% 50%;animation:flagwave 2.6s ease-in-out infinite}
+@keyframes flagwave{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(4deg)}}
+.section{padding:56px 0;scroll-margin-top:82px}
+.section-head{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;flex-wrap:wrap;margin-bottom:22px}
+.section-index{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:var(--accent-ink)}
+h2{font-size:clamp(1.7rem,3vw,2.5rem);letter-spacing:-.04em;line-height:1.1;margin:8px 0 0}
+.section-note{max-width:48ch;color:var(--muted);font-size:.93rem;margin:0}
+.worked{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;background:var(--ink);color:#F6EFEF;border-radius:12px;padding:15px 19px;margin-bottom:18px;font-size:.88rem;box-shadow:var(--shadow)}
+.worked .wk-label{font-size:.64rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#F0A8D8}
+.worked b{color:#fff;font-variant-numeric:tabular-nums}
+.workspace{display:grid;grid-template-columns:minmax(0,.4fr) minmax(0,.6fr);gap:20px;align-items:stretch}
+.controls,.result{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 12px 30px rgba(63,46,29,.08);min-width:0}
+.controls h3,.result h3{margin:0 0 5px;font-size:1.02rem}.hint{margin:0 0 18px;font-size:.85rem;color:var(--muted)}
+.choice-list{display:grid;gap:9px}
+.choice{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:11px;padding:12px 14px;cursor:pointer;transition:transform .18s,border-color .18s,background .18s;min-width:0}
+.choice:hover{transform:translateX(3px);border-color:var(--accent-ink)}
+.choice[aria-pressed="true"]{border-color:var(--accent-ink);background:var(--soft);box-shadow:inset 3px 0 0 var(--accent-ink)}
+.choice .num{font-size:.68rem;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums;width:22px;flex:none;text-align:center}
+.choice .txt{font-weight:700;font-size:.9rem;min-width:0}.choice .sub{display:block;font-weight:500;color:var(--muted);font-size:.74rem}
+.choice .tick{margin-left:auto;color:var(--accent-ink);font-weight:800;opacity:0}.choice[aria-pressed="true"] .tick{opacity:1}
+.result{position:relative;display:flex;flex-direction:column}
+.result::after{content:"";position:absolute;inset:0;border-radius:var(--radius);border:2px solid var(--accent-ink);pointer-events:none;opacity:0;transform:scale(.98)}
+.result.flash::after{animation:frame .6s ease-out}
+@keyframes frame{0%{opacity:.85;transform:scale(.98)}100%{opacity:0;transform:scale(1)}}
+.result-top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;border-bottom:1px dashed var(--line);padding-bottom:11px;margin-bottom:14px}
+.result-label{font-size:.65rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.status-pill{font-size:.7rem;font-weight:800;background:var(--soft);padding:5px 10px;border-radius:999px;white-space:nowrap}
+.status-pill.changed{background:var(--accent-ink);color:#fff}
+.visual{flex:1;min-height:260px;display:flex;align-items:center;justify-content:center;background:#FDF3F0;border:1px dashed rgba(63,46,29,.3);border-radius:12px;padding:14px;overflow:hidden}
+.visual svg{width:100%;height:auto;max-height:340px;display:block}
+.readout{display:flex;flex-wrap:wrap;gap:7px 20px;margin-top:14px;font-size:.83rem;color:var(--muted)}
+.readout b{color:var(--ink);font-variant-numeric:tabular-nums}.readout .sep{color:rgba(63,46,29,.24)}
+.bin-section{position:relative}
+.bin-section::before{content:"";position:absolute;inset:24px 4px -12px;background:rgba(47,111,180,.10);border:2px solid rgba(193,47,148,.5);border-radius:22px;z-index:-1;transform:rotate(.7deg)}
+.bin-section .workspace{grid-template-columns:minmax(0,.34fr) minmax(0,.66fr);gap:24px}
+.bin-section .result{box-shadow:0 24px 54px rgba(63,46,29,.16);border:2px solid rgba(193,47,148,.55);padding:28px}
+.bin-section .visual{min-height:300px}
+.lockpop{animation:lockpop .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes lockpop{0%{transform:translateY(-7px)}60%{transform:translateY(2px)}100%{transform:translateY(0)}}
+.folderdrop{animation:folderdrop .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes folderdrop{0%{transform:translateY(-16px);opacity:.4}100%{transform:translateY(0);opacity:1}}
+.pulse-ring{transform-origin:center;animation:pulsering 1.6s ease-out infinite}
+@keyframes pulsering{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(1.7)}}
+.fill-track{height:16px;background:#fff;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-top:10px}
+.fill-bar{height:100%;background:linear-gradient(90deg,var(--flag),var(--accent));transition:width .45s cubic-bezier(.2,.8,.2,1)}
+.action-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+.action-row button{border:1px solid var(--line);background:#fff;border-radius:9px;padding:10px 15px;font-weight:700;cursor:pointer}
+.action-row button:hover{background:var(--soft)}
+.action-row button.primary{background:var(--accent-ink);color:#fff;border-color:var(--accent-ink)}
+.state-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;width:100%}
+.state-card{border:2px solid var(--line);background:#fff;border-radius:12px;padding:11px 9px 9px;cursor:pointer;text-align:center;transition:transform .18s,border-color .18s,box-shadow .18s;min-width:0}
+.state-card:hover{transform:translateY(-3px);border-color:var(--accent-ink)}
+.state-card[aria-pressed="true"]{border-color:var(--accent-ink);box-shadow:0 0 0 3px var(--soft)}
+.state-card svg{width:100%;height:auto;display:block}
+.state-card .sname{display:block;font-weight:800;font-size:.82rem;margin-top:7px}
+.state-card .ssub{display:block;font-size:.7rem;color:var(--muted)}
+.verdict{border-radius:10px;padding:12px 14px;font-weight:700;font-size:.88rem;margin-top:12px;border:1px solid var(--line);background:#fff}
+.verdict.ok{border-color:rgba(34,107,20,.5);background:rgba(72,193,47,.12)}
+.verdict.no{border-color:#8E2438;background:rgba(210,81,106,.12);color:#7A1B2E}
+.site-footer{border-top:3px solid var(--flag);background:rgba(63,46,29,.04);margin-top:48px}
+.footer-inner{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;padding:32px 0;font-size:.82rem;color:var(--muted)}
+.js .reveal{opacity:0;transform:translateY(16px)}
+.js .reveal.in{opacity:1;transform:none;transition:opacity .6s,transform .6s cubic-bezier(.2,.8,.2,1)}
+@media(max-width:960px){
+ .hero-grid{grid-template-columns:minmax(0,1fr);gap:30px}
+ .plan-card{transform:none;max-width:640px}
+ .workspace,.bin-section .workspace{grid-template-columns:minmax(0,1fr)}
+ .controls,.result,.hero-grid>*,.choice,.choice .txt{min-width:0}
+ .nav{display:none;position:absolute;top:70px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:stretch;padding:12px 20px 18px;border-bottom:1px solid var(--line)}
+ .nav.open{display:flex}.nav a{padding:11px 12px}
+ .menu-btn{display:block}
+}
+@media(max-width:560px){
+ .wrap{width:calc(100% - 28px)}.hero{padding:40px 0 32px}.section{padding:42px 0}
+ h1{font-size:2.35rem}
+ .actions{flex-direction:column;align-items:stretch}.btn{justify-content:center}
+ .controls,.result{padding:17px}
+ .state-grid{grid-template-columns:minmax(0,1fr)}
+ .status-pill{white-space:normal}
+ .worked{gap:6px 16px;font-size:.82rem}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+ .flagwave,.pulse-ring{animation:none!important}
+ .js .reveal{opacity:1!important;transform:none!important}
+ .result.flash::after{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner">
+ <a class="brand" href="#overview">
+  <svg viewBox="0 0 64 64" role="img" aria-label="Quiet Cart Commons shred bin logo"><rect width="64" height="64" rx="12" fill="#3F2E1D"/><rect x="14" y="22" width="30" height="30" rx="4" fill="#E8EEF4"/><path d="M44 22v18l11-6z" fill="#2F6FB4"/><path d="M44 22v30" stroke="#C12F94" stroke-width="4"/><path d="M22 30h14M22 38h14" stroke="#3F2E1D" stroke-width="3" stroke-linecap="round"/></svg>
+  <span>Quiet Cart Commons <small>shred-bin status board</small></span>
+ </a>
+ <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+ <nav class="nav" id="nav" aria-label="Primary">
+  <a href="#bin-view">Bin View</a><a href="#route-legend">Route Legend</a><a href="#capacity-proof">Capacity Proof</a><a href="#closing-check">Closing Check</a>
+  <a class="nav-cta" href="#bin-view">Try the demo</a>
+ </nav>
+</div></header>
+
+<main id="main">
+<section class="hero" id="overview"><div class="wrap hero-grid">
+ <div class="reveal in">
+  <span class="eyebrow">Nonclinical care operations · clinic support</span>
+  <h1>Clinic document <em>shred bin</em> status illustrations.</h1>
+  <p class="lede">Lockable bins with blue status flags, mapped on a quiet clinic floor plan so housekeeping leads can read secure, ready and full states before collection.</p>
+  <span class="benefit">For clinic office housekeeping leads · worked example first</span>
+  <div class="actions"><a class="btn btn-primary" href="#bin-view">Try the demo →</a><a class="btn btn-secondary" href="#route-legend">See more examples →</a></div>
+  <div class="meta-strip"><div><strong>2</strong>bin states</div><div><strong>2</strong>route points</div><div><strong>8</strong>folder capacity</div></div>
+ </div>
+ <div class="plan-card reveal in" role="img" aria-label="Clinic floor plan with three lockable shred bins and blue status flags">
+  <div class="plan-top"><span>Floor plan · shred point</span><span>Flags · illustrative</span></div>
+  <svg viewBox="0 0 520 330" aria-hidden="true">
+   <rect width="520" height="330" fill="#FDF6F2"/>
+   <path d="M20 290h480M20 40h480" stroke="rgba(63,46,29,.25)" stroke-width="3"/>
+   <rect x="40" y="70" width="170" height="120" rx="6" fill="#fff" stroke="#3F2E1D" stroke-width="3"/>
+   <text x="58" y="98" font-size="13" font-weight="800" fill="#3F2E1D" font-family="sans-serif">RECEPTION</text>
+   <rect x="310" y="70" width="170" height="120" rx="6" fill="#fff" stroke="#3F2E1D" stroke-width="3"/>
+   <text x="328" y="98" font-size="13" font-weight="800" fill="#3F2E1D" font-family="sans-serif">BACK OFFICE</text>
+   <path d="M210 130h100" stroke="#C12F94" stroke-width="4" stroke-dasharray="8 7"/>
+   <g>
+    <rect x="86" y="210" width="76" height="72" rx="6" fill="#E8EEF4" stroke="#3F2E1D" stroke-width="3"/>
+    <path d="M162 210v72" stroke="#2F6FB4" stroke-width="4"/><path class="flagwave" d="M162 210l34 10-34 10z" fill="#2F6FB4"/>
+    <rect x="222" y="210" width="76" height="72" rx="6" fill="#E8EEF4" stroke="#3F2E1D" stroke-width="3"/>
+    <path d="M298 210v72" stroke="#2F6FB4" stroke-width="4"/><path class="flagwave" d="M298 210l34 10-34 10z" fill="#2F6FB4" style="animation-delay:.8s"/>
+    <rect x="358" y="210" width="76" height="72" rx="6" fill="#E8EEF4" stroke="#3F2E1D" stroke-width="3"/>
+    <path d="M434 210v72" stroke="#2F6FB4" stroke-width="4"/><path class="flagwave" d="M434 210l34 10-34 10z" fill="#2F6FB4" style="animation-delay:1.5s"/>
+   </g>
+   <text x="30" y="316" font-size="11" fill="#6B5540" font-family="sans-serif">LOCKABLE BINS · BLUE STATUS FLAGS · FICTIONAL SAMPLES ONLY</text>
+  </svg>
+ </div>
+</div></section>
+
+<section class="section bin-section" id="bin-view"><div class="wrap">
+ <div class="section-head reveal"><div><span class="section-index">01 / Bin View</span><h2>Secure, or ready for collection</h2></div><p class="section-note">How to use the demo — one worked example first. The fixture state, lock and flag all change together.</p></div>
+ <div class="worked reveal" aria-label="Worked example inputs and expected result">
+  <span class="wk-label">Worked example</span>
+  <span>Inputs: <b id="wkState">Secure</b> · route <b id="wkRoute">Reception</b></span>
+  <span aria-hidden="true">→</span>
+  <span>Expected: <b id="wkResult">lid locked · blue flag down</b></span>
+ </div>
+ <div class="workspace">
+  <div class="controls reveal"><h3>Fixture state</h3><p class="hint">Present secure or ready for collection. The drawing updates immediately.</p><div class="choice-list" id="binStateChoices" role="group" aria-label="Bin state selection"></div></div>
+  <div class="result reveal" id="binResult"><div class="result-top"><span class="result-label">Result · bin state</span><span class="status-pill" id="binStatus">State: Secure</span></div>
+   <div class="visual" id="binVisual" role="img" aria-label="Shred bin state preview"></div>
+   <div class="readout"><span>State: <b id="binReadout">Secure</b></span><span class="sep">/</span><span>Lock: <b id="binLock">closed</b></span><span class="sep">/</span><span>Flag: <b id="binFlag">down · blue</b></span></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="section" id="route-legend"><div class="wrap">
+ <div class="section-head reveal"><div><span class="section-index">02 / Route Legend</span><h2>Where to stand on the route</h2></div><p class="section-note">Select reception or back office and the standing point moves on the floor plan.</p></div>
+ <div class="workspace">
+  <div class="controls reveal"><h3>Standing point</h3><p class="hint">The marker shows where the collection starts, in words and position.</p><div class="choice-list" id="routeChoices" role="group" aria-label="Route legend selection"></div></div>
+  <div class="result reveal" id="routeResult"><div class="result-top"><span class="result-label">Result · floor plan</span><span class="status-pill" id="routeStatus">Point: Reception door</span></div>
+   <div class="visual" id="routeVisual" role="img" aria-label="Route legend floor plan with standing point"></div>
+   <div class="readout"><span>Route: <b id="routeReadout">Reception</b></span><span class="sep">/</span><span>Standing point: <b id="routePoint">by the reception door</b></span><span class="sep">/</span><span>Bin state kept: <b id="routeState">Secure</b></span></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="section" id="capacity-proof"><div class="wrap">
+ <div class="section-head reveal"><div><span class="section-index">03 / Capacity Proof</span><h2>Click folders, watch the fill</h2></div><p class="section-note">Add simulated folders one at a time. The fill marker rises and the count stays beside the bin.</p></div>
+ <div class="workspace">
+  <div class="controls reveal"><h3>Simulated folders</h3><p class="hint">Capacity is 8 folders in this fixture. Emptying is explicit.</p>
+   <div class="action-row" style="margin-top:0"><button type="button" class="primary" id="addFolderBtn">Add a folder</button><button type="button" id="emptyBinBtn">Empty bin</button></div>
+   <div class="fill-track" aria-hidden="true"><div class="fill-bar" id="fillBar" style="width:0%"></div></div>
+   <p class="hint" style="margin-top:8px">Fill marker updates with every folder added.</p></div>
+  <div class="result reveal" id="capacityResult"><div class="result-top"><span class="result-label">Result · fill marker</span><span class="status-pill" id="capacityStatus">0 of 8 folders · empty</span></div>
+   <div class="visual" id="capacityVisual" role="img" aria-label="Bin fill preview"></div>
+   <div class="readout"><span>Folders: <b id="capacityCount">0</b> / 8</span><span class="sep">/</span><span>Fill level: <b id="capacityPct">0</b>%</span><span class="sep">/</span><span>Capacity note: <b id="capacityNote">room for 8 more</b></span></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="section" id="closing-check"><div class="wrap">
+ <div class="section-head reveal"><div><span class="section-index">04 / Closing Check</span><h2>Flag the incorrect state</h2></div><p class="section-note">Review four pictured bin states and tap the one that is incorrect. Attempts are counted until you find it.</p></div>
+ <div class="workspace">
+  <div class="controls reveal"><h3>Pictured states</h3><p class="hint">Tap a card to flag it as the incorrect state.</p><div class="choice-list" id="closingInfo" aria-label="Closing check status"></div><div class="verdict" id="closingVerdict" role="status">No flag yet — inspect the four states on the right.</div></div>
+  <div class="result reveal" id="closingResult"><div class="result-top"><span class="result-label">Result · four states</span><span class="status-pill" id="closingStatus">0 attempts</span></div>
+   <div class="visual"><div class="state-grid" id="stateGrid" role="group" aria-label="Four pictured bin states"></div></div>
+   <div class="readout"><span>Attempts: <b id="closingAttempts">0</b></span><span class="sep">/</span><span>Flagged: <b id="closingFlagged">none</b></span><span class="sep">/</span><span>Incorrect state: <b>overfull, lid propped</b></span></div>
+  </div>
+ </div>
+</div></section>
+</main>
+
+<footer class="site-footer"><div class="wrap footer-inner">
+ <div><strong>Quiet Cart Commons</strong> — Clinic document shred bin status illustrations, for clinic office housekeeping leads.</div>
+ <div>Nonclinical demonstration with fictional bins and folders only · never use real patient information.</div>
+</div></footer>
+
+<script>
+(function(){
+ "use strict";
+ var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ var binStates={
+  secure:{label:"Secure",sub:"Locked · flag down",lock:"closed",flag:"down · blue",expect:"lid locked · blue flag down"},
+  ready:{label:"Ready for collection",sub:"Unlocked · flag up",lock:"open",flag:"up · blue",expect:"lid released · blue flag up"}
+ };
+ var routes={
+  reception:{label:"Reception",sub:"Collection starts at reception",point:"by the reception door",x:110,y:150},
+  backoffice:{label:"Back office",sub:"Collection starts at back office",point:"by the back-office door",x:340,y:150}
+ };
+ var pickStates=[
+  {id:"A",label:"State A · Secure",sub:"locked, flag down",kind:"secure"},
+  {id:"B",label:"State B · Overfull",sub:"lid propped open",kind:"overfull"},
+  {id:"C",label:"State C · Ready",sub:"flag up, awaiting pickup",kind:"ready"},
+  {id:"D",label:"State D · Empty",sub:"closed and empty",kind:"empty"}
+ ];
+ var state={bin:"secure",route:"reception",folders:0,closingFlagged:null,attempts:0,solved:false};
+ function q(s){return document.querySelector(s)}
+ function binSVG(mode,folders){
+  var ready=mode==="ready";
+  var n=folders||0;
+  var folderRects="";
+  for(var i=0;i<n;i++){var fx=152+(i%4)*30,fy=210-Math.floor(i/4)*26;folderRects+='<rect class="folderdrop" x="'+fx+'" y="'+fy+'" width="24" height="34" rx="3" fill="#EFE3D2" stroke="#8A6642" stroke-width="2"/>';}
+  var lid=ready?'<g transform="rotate(-14 200 128)"><rect x="118" y="104" width="164" height="22" rx="7" fill="#3F2E1D"/><path d="M200 104v-18" stroke="#2F6FB4" stroke-width="5"/><path class="flagwave" d="M200 86l38 10-38 10z" fill="#2F6FB4"/></g>'
+                :'<rect x="118" y="104" width="164" height="22" rx="7" fill="#3F2E1D"/><g class="lockpop"><path d="M186 104v-14a14 14 0 0 1 28 0v14" fill="none" stroke="#3F2E1D" stroke-width="7"/><rect x="180" y="100" width="40" height="30" rx="7" fill="#2F6FB4"/><circle cx="200" cy="113" r="5" fill="#fff"/><path d="M200 113v8" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g><path class="flagwave" d="M282 104v34l26-9z" fill="#2F6FB4"/>';
+  return '<svg viewBox="0 0 400 280" role="img" aria-label="Shred bin in '+binStates[mode].label+' state"><rect width="400" height="280" fill="none"/>'
+   +'<rect x="126" y="128" width="148" height="118" rx="10" fill="#E8EEF4" stroke="#3F2E1D" stroke-width="3"/>'
+   +'<rect x="126" y="128" width="148" height="118" rx="10" fill="none" stroke="#C12F94" stroke-width="1.6" stroke-dasharray="6 6"/>'
+   +folderRects+lid
+   +'<path d="M150 176h100M150 200h100" stroke="#9AA5A0" stroke-width="3"/>'
+   +'<text x="18" y="268" font-size="11" font-weight="800" fill="#4B6663" font-family="sans-serif">'+binStates[mode].label.toUpperCase()+' · '+binStates[mode].lock.toUpperCase()+' · FLAG '+binStates[mode].flag.toUpperCase()+'</text></svg>';
+ }
+ function miniBin(kind){
+  if(kind==="secure")return '<svg viewBox="0 0 200 150" aria-hidden="true"><rect x="52" y="52" width="96" height="76" rx="8" fill="#E8EEF4" stroke="#3F2E1D" stroke-width="3"/><rect x="52" y="40" width="96" height="15" rx="5" fill="#3F2E1D"/><path d="M92 40v-8a8 8 0 0 1 16 0v8" fill="none" stroke="#3F2E1D" stroke-width="5"/><path d="M148 40l24 8-24 8z" fill="#2F6FB4"/></svg>';
+  if(kind==="ready")return '<svg viewBox="0 0 200 150" aria-hidden="true"><rect x="52" y="58" width="96" height="70" rx="8" fill="#E8EEF4" stroke="#3F2E1D" stroke-width="3"/><g transform="rotate(-16 100 52)"><rect x="52" y="40" width="96" height="14" rx="5" fill="#3F2E1D"/></g><path d="M148 34v34l26-9z" fill="#2F6FB4"/><path d="M96 34v14" stroke="#3F2E1D" stroke-width="4"/></svg>';
+  if(kind==="overfull")return '<svg viewBox="0 0 200 150" aria-hidden="true"><rect x="52" y="64" width="96" height="64" rx="8" fill="#E8EEF4" stroke="#8E2438" stroke-width="3"/><rect x="60" y="30" width="22" height="38" rx="3" fill="#EFE3D2" stroke="#8A6642" stroke-width="2"/><rect x="88" y="22" width="22" height="44" rx="3" fill="#EFE3D2" stroke="#8A6642" stroke-width="2"/><rect x="116" y="34" width="22" height="34" rx="3" fill="#EFE3D2" stroke="#8A6642" stroke-width="2"/><g transform="rotate(-26 148 66)"><rect x="52" y="52" width="96" height="14" rx="5" fill="#3F2E1D"/></g><text x="128" y="24" font-size="11" font-weight="800" fill="#8E2438" font-family="sans-serif">!</text></svg>';
+  return '<svg viewBox="0 0 200 150" aria-hidden="true"><rect x="52" y="58" width="96" height="70" rx="8" fill="#E8EEF4" stroke="#3F2E1D" stroke-width="3"/><rect x="52" y="46" width="96" height="14" rx="5" fill="#3F2E1D"/><path d="M148 66v26l20-7z" fill="#2F6FB4" opacity=".65"/></svg>';
+ }
+ function routeSVG(){
+  var r=routes[state.route];
+  return '<svg viewBox="0 0 420 270" role="img" aria-label="Floor plan with standing point at '+r.label+'"><rect width="420" height="270" fill="#FDF6F2"/>'
+   +'<rect x="36" y="36" width="150" height="96" rx="6" fill="#fff" stroke="#3F2E1D" stroke-width="3"/><text x="52" y="64" font-size="13" font-weight="800" fill="#3F2E1D" font-family="sans-serif">RECEPTION</text>'
+   +'<rect x="234" y="36" width="150" height="96" rx="6" fill="#fff" stroke="#3F2E1D" stroke-width="3"/><text x="250" y="64" font-size="13" font-weight="800" fill="#3F2E1D" font-family="sans-serif">BACK OFFICE</text>'
+   +'<path d="M186 84h48M234 84h-48" stroke="#C12F94" stroke-width="4" stroke-dasharray="8 7"/>'
+   +'<rect x="150" y="168" width="120" height="58" rx="8" fill="#E8EEF4" stroke="#3F2E1D" stroke-width="3"/>'
+   +'<path d="M270 168v58" stroke="#2F6FB4" stroke-width="4"/><path class="flagwave" d="M270 168l30 9-30 9z" fill="#2F6FB4"/>'
+   +'<circle class="pulse-ring" cx="'+r.x+'" cy="'+r.y+'" r="17" fill="none" stroke="#C12F94" stroke-width="3"/>'
+   +'<circle cx="'+r.x+'" cy="'+r.y+'" r="9" fill="#C12F94" stroke="#fff" stroke-width="3"/>'
+   +'<text x="'+(r.x-52)+'" y="'+(r.y-26)+'" font-size="12" font-weight="800" fill="#8E1B6B" font-family="sans-serif">STAND HERE</text>'
+   +'<text x="18" y="256" font-size="11" font-weight="800" fill="#4B6663" font-family="sans-serif">ROUTE: '+r.label.toUpperCase()+' · '+r.point.toUpperCase()+'</text></svg>';
+ }
+ function choices(el,items,key){
+  el.innerHTML=items.map(function(it,i){
+   var v=String(typeof it==="object"?it.value:it),l=typeof it==="object"?it.label:it,s=typeof it==="object"?it.sub:"";
+   return '<button type="button" class="choice" data-key="'+key+'" data-val="'+v+'" aria-pressed="'+(String(state[key])===v)+'"><span class="num">'+String(i+1).padStart(2,"0")+'</span><span class="txt">'+l+'<span class="sub">'+s+'</span></span><span class="tick" aria-hidden="true">✓</span></button>';
+  }).join("");
+ }
+ function flash(id){
+  if(reduce)return;var el=q("#"+id);if(!el)return;
+  el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash");
+  var p=el.querySelector(".status-pill");if(p){p.classList.add("changed");setTimeout(function(){p.classList.remove("changed");},650);}
+ }
+ function renderBin(){
+  var b=binStates[state.bin];
+  q("#binVisual").innerHTML=binSVG(state.bin,0);
+  q("#binStatus").textContent="State: "+b.label;
+  q("#binReadout").textContent=b.label;
+  q("#binLock").textContent=b.lock;
+  q("#binFlag").textContent=b.flag;
+  q("#wkState").textContent=b.label;
+  q("#wkResult").textContent=b.expect;
+ }
+ function renderRoute(){
+  var r=routes[state.route];
+  q("#routeVisual").innerHTML=routeSVG();
+  q("#routeStatus").textContent="Point: "+r.label+" door";
+  q("#routeReadout").textContent=r.label;
+  q("#routePoint").textContent=r.point;
+  q("#routeState").textContent=binStates[state.bin].label;
+  q("#wkRoute").textContent=r.label;
+ }
+ function renderCapacity(){
+  var n=state.folders,pct=Math.round(n/8*100);
+  q("#fillBar").style.width=pct+"%";
+  q("#capacityVisual").innerHTML=binSVG(state.bin,n);
+  q("#capacityStatus").textContent=n+" of 8 folders · "+(pct>=100?"at capacity":pct+"% full");
+  q("#capacityCount").textContent=n;
+  q("#capacityPct").textContent=pct;
+  q("#capacityNote").textContent=n>=8?"at capacity — empty before adding more":("room for "+(8-n)+" more");
+ }
+ function renderClosing(){
+  q("#stateGrid").innerHTML=pickStates.map(function(s){
+   return '<button type="button" class="state-card" data-check="'+s.id+'" aria-pressed="'+(state.closingFlagged===s.id)+'" aria-label="Flag '+s.label+' as incorrect">'+miniBin(s.kind)+'<span class="sname">'+s.label+'</span><span class="ssub">'+s.sub+'</span></button>';
+  }).join("");
+  q("#closingStatus").textContent=state.attempts+" attempt"+(state.attempts===1?"":"s")+(state.solved?" · solved":"");
+  q("#closingAttempts").textContent=state.attempts;
+  q("#closingFlagged").textContent=state.closingFlagged||"none";
+  q("#closingInfo").innerHTML='<div style="display:flex;justify-content:space-between;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:.82rem"><span>Attempts</span><b>'+state.attempts+'</b></div>';
+ }
+ function renderAll(){renderBin();renderRoute();renderCapacity();renderClosing();}
+ choices(q("#binStateChoices"),Object.keys(binStates).map(function(k){return {value:k,label:binStates[k].label,sub:binStates[k].sub};}),"bin");
+ choices(q("#routeChoices"),Object.keys(routes).map(function(k){return {value:k,label:routes[k].label,sub:routes[k].sub};}),"route");
+ renderAll();
+
+ document.addEventListener("click",function(e){
+  var b=e.target.closest('.choice[data-key="bin"]');
+  if(b){state.bin=b.getAttribute("data-val");Array.prototype.forEach.call(document.querySelectorAll('.choice[data-key="bin"]'),function(x){x.setAttribute("aria-pressed",String(x===b));});renderBin();renderRoute();renderCapacity();flash("binResult");return;}
+  var r=e.target.closest('.choice[data-key="route"]');
+  if(r){state.route=r.getAttribute("data-val");Array.prototype.forEach.call(document.querySelectorAll('.choice[data-key="route"]'),function(x){x.setAttribute("aria-pressed",String(x===r));});renderRoute();flash("routeResult");return;}
+  if(e.target.closest("#addFolderBtn")){if(state.folders<8)state.folders++;renderCapacity();flash("capacityResult");return;}
+  if(e.target.closest("#emptyBinBtn")){state.folders=0;renderCapacity();flash("capacityResult");return;}
+  var card=e.target.closest(".state-card");
+  if(card){
+   var id=card.getAttribute("data-check");
+   state.closingFlagged=id;state.attempts++;
+   var found=pickStates.filter(function(s){return s.id===id;})[0];
+   var verdict=q("#closingVerdict");
+   if(found.kind==="overfull"){state.solved=true;verdict.className="verdict ok";verdict.textContent="Correct — State B is incorrect: the bin is overfull with its lid propped open. Close-out action: empty and secure it.";}
+   else{verdict.className="verdict no";verdict.textContent="Not that one — "+found.label+" is a valid state. Look for the bin whose lid cannot close properly.";}
+   renderClosing();flash("closingResult");
+  }
+ });
+
+ var mb=q("#menuBtn"),nav=q("#nav");
+ mb.addEventListener("click",function(){var o=nav.classList.toggle("open");mb.setAttribute("aria-expanded",String(o));});
+ nav.addEventListener("click",function(e){if(e.target.tagName==="A"){nav.classList.remove("open");mb.setAttribute("aria-expanded","false");}});
+
+ var rev=document.querySelectorAll(".reveal:not(.in)");
+ if("IntersectionObserver" in window&&!reduce){
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);}});},{threshold:.12});
+  rev.forEach(function(el){io.observe(el);});
+ }else{rev.forEach(function(el){el.classList.add("in");});}
+})();
+</script>
+</body>
+</html>
